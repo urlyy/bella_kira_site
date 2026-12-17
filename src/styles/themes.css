@@ -367,7 +367,6 @@ html[data-theme="dark"] .profile-visual::after {
 }
 
 html[data-theme="dark"] .support-visual,
-html[data-theme="dark"] .watch-visual,
 html[data-theme="dark"] .stickers-visual {
 	background:
 		radial-gradient(
@@ -683,7 +682,6 @@ html[data-theme="light"] .schedule-action i {
 }
 
 html[data-theme="light"] .support-visual,
-html[data-theme="light"] .watch-visual,
 html[data-theme="light"] .stickers-visual {
 	color: #4b313b;
 	background:
@@ -711,8 +709,7 @@ html[data-theme="light"] .support-visual::before {
 		linear-gradient(90deg, rgba(151, 68, 75, 0.055) 1px, transparent 1px);
 }
 
-html[data-theme="light"] .support-visual::after,
-html[data-theme="light"] .watch-visual::before {
+html[data-theme="light"] .support-visual::after {
 	background: linear-gradient(
 		90deg,
 		rgba(183, 79, 87, 0.36),
@@ -722,29 +719,20 @@ html[data-theme="light"] .watch-visual::before {
 }
 
 html[data-theme="light"] .support-heading p,
-html[data-theme="light"] .watch-heading p,
 html[data-theme="light"] .stickers-heading p {
 	color: #9e5360;
 }
 
 html[data-theme="light"] .support-heading > span,
-html[data-theme="light"] .watch-heading > span,
 html[data-theme="light"] .stickers-heading > span,
 html[data-theme="light"] .support-footnote,
-html[data-theme="light"] .video-card time,
-html[data-theme="light"] .video-collection h2 span,
-html[data-theme="light"] .sticker-section-heading span,
-html[data-theme="light"] .fan-sticker-credit,
-html[data-theme="light"] .fan-sticker-pending {
+html[data-theme="light"] .sticker-section-heading span {
 	color: rgba(82, 49, 59, 0.6);
 }
 
 html[data-theme="light"] .support-heading h1,
-html[data-theme="light"] .watch-heading h1,
 html[data-theme="light"] .stickers-heading h1,
-html[data-theme="light"] .video-collection h2,
 html[data-theme="light"] .sticker-section-heading h2,
-html[data-theme="light"] .video-card,
 html[data-theme="light"] .support-lyrics-intro p,
 html[data-theme="light"] .support-song-copy strong,
 html[data-theme="light"] .support-song-list a {
@@ -845,39 +833,10 @@ html[data-theme="light"] .official-sticker-group[open] summary {
 	background: rgba(219, 125, 116, 0.12);
 }
 
-html[data-theme="light"] .watch-next,
 html[data-theme="light"] .official-sticker-purchase {
 	border-color: rgba(166, 76, 82, 0.26);
 	color: #553741;
 	background: rgba(255, 249, 246, 0.6);
-}
-
-html[data-theme="light"] .watch-next small {
-	color: #a35461;
-}
-
-html[data-theme="light"] .watch-next i {
-	color: #fff;
-	background: #c96868;
-}
-
-html[data-theme="light"] .video-cover {
-	background: #e8b8b4;
-	box-shadow: 0 15px 36px rgba(116, 49, 57, 0.15);
-}
-
-html[data-theme="light"] .video-card--warned strong > span {
-	border-radius: 2px;
-	background: #080609;
-	box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.05);
-	color: transparent;
-}
-
-html[data-theme="light"] .video-card--warned:hover strong > span,
-html[data-theme="light"] .video-card--warned:focus-visible strong > span {
-	background: transparent;
-	box-shadow: none;
-	color: #49303a;
 }
 
 html[data-theme="light"] .official-sticker-group summary i::before,
@@ -886,17 +845,11 @@ html[data-theme="light"] .official-sticker-group summary i::after {
 }
 
 html[data-theme="light"] .official-sticker-purchase,
-html[data-theme="light"] .official-sticker,
-html[data-theme="light"] .fan-sticker-empty {
+html[data-theme="light"] .official-sticker {
 	border-color: rgba(155, 70, 77, 0.16);
 	color: #553741;
 	background: rgba(255, 249, 246, 0.66);
 	box-shadow: 0 10px 25px rgba(122, 53, 61, 0.1);
-}
-
-html[data-theme="light"] .fan-sticker-credit strong,
-html[data-theme="light"] .fan-sticker-credit a {
-	color: rgba(79, 47, 57, 0.8);
 }
 
 html[data-theme="light"] .gallery-page .gallery-visual {

@@ -8,13 +8,12 @@ const navigation = [
 	{ label: "应援指南", href: "/#support", page: 2 },
 	{ label: "一路繁花", href: "/#timeline", page: 3 },
 	{ label: "服装展示", href: "/#outfits", page: 4 },
-	{ label: "推荐视频", href: "/#watch", page: 5 },
-	{ label: "表情包", href: "/#stickers", page: 6 },
-	{ label: "画廊", href: "/#gallery", page: 7 },
-	{ label: "同人文", href: "/#fiction", page: 8 },
-	{ label: "枝江路标", href: "/#corner", page: 9 },
-	{ label: "互动空间", href: isGames ? "/games/" : "/#space", page: 10 },
-	{ label: "站点公告", href: "/#notice", page: 11 },
+	{ label: "表情包", href: "/#stickers", page: 5 },
+	{ label: "画廊", href: "/#gallery", page: 6 },
+	{ label: "同人文", href: "/#fiction", page: 7 },
+	{ label: "枝江路标", href: "/#corner", page: 8 },
+	{ label: "互动空间", href: isGames ? "/games/" : "/#space", page: 9 },
+	{ label: "站点公告", href: "/#notice", page: 10 },
 ];
 
 const homeNavigation = navigation.filter((item) => Number.isInteger(item.page));
@@ -222,7 +221,6 @@ const initialMobileLabel = isGames ? "互动空间" : "首页";
 		"#support",
 		"#timeline",
 		"#outfits",
-		"#watch",
 		"#stickers",
 		"#gallery",
 		"#fiction",

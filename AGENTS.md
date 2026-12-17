@@ -27,7 +27,6 @@ The canonical user-facing name is `贝拉kira`. The current header wordmark rend
 - The site is a static Astro project. Astro owns routes and content assembly; React is used for stateful islands such as the D3 timeline; Three.js handles the PMX model stage; native DOM, Canvas, Web Audio, and GSAP support the remaining interactions.
 - Source code lives in `src/`; deployable media and models live in `public/assets/`; browser experiences live at `src/pages/games/<slug>/`. Do not recreate retired `research/` or `prototypes/` directories.
 - Content is maintained in:
-    - `src/content/recommended-videos.json`
     - `src/content/stickers.json`
     - `src/content/fan-fiction.json`
     - `src/content/timeline-events.ts`
@@ -45,13 +44,12 @@ The fixed home sequence and hashes are:
 3. `应援指南` — `#support`
 4. `一路繁花` — `#timeline`
 5. `服装展示` — `#outfits`
-6. `推荐视频` — `#watch`
-7. `表情包` — `#stickers`
-8. `画廊` — `#gallery`
-9. `同人文` — `#fiction`
-10. `枝江路标` — `#corner`
-11. `互动空间` — `#space`
-12. `站点公告` — `#notice`
+6. `表情包` — `#stickers`
+7. `画廊` — `#gallery`
+8. `同人文` — `#fiction`
+9. `枝江路标` — `#corner`
+10. `互动空间` — `#space`
+11. `站点公告` — `#notice`
 
 `站点公告` is the final home chapter and uses the same wheel/swipe wipe navigation as the other chapters. The legacy `/notice/` route redirects to `/#notice`. `/games/` is the standalone interactive-space lobby. From non-game routes, the persistent `互动空间` link returns to `/#space`; routes already under `/games/` may link to `/games/`. The legacy `/timeline` route redirects to `/#timeline`.
 
@@ -105,12 +103,9 @@ When chapter order changes, update all of these together: `src/pages/index.astro
 - Outfit names are not shown. Each entry needs only a character cutout plus its background and fit metadata. The ring maintains at least nine planes when the archive is small and lazy-loads distant character images through `data-src`.
 - Outfit cutouts under `public/assets/clothes/` and wallpapers under `public/assets/cloth_bg/` are converted to versioned WebP assets by `npm run clothes:optimize` and `npm run cloth-bg:optimize`; commit source images, optimized files, and manifests together.
 
-### 推荐视频、表情包、画廊与同人文
+### 表情包、画廊与同人文
 
-- Recommended collections and items render strictly in JSON array order. `publishedAt` is displayed verbatim. Covers are local files under `public/assets/recommended-videos/covers/`, remain clipped to 16:9, and titles clamp to two lines. An optional `coverWarning` produces the synchronized blurred-cover/title-spoiler treatment.
-- Recommended-video covers are converted to versioned 640×360 WebP assets by `npm run recommended-covers:optimize`; commit the source images, optimized files, and manifest together.
-- Sticker groups come from `stickers.json`. Official and managed fan-made groups are independent, initially collapsed accordions whose DOM is created on first open. Grouped images use `data-src` plus an observer rooted to the sticker scroll surface. Closing a large group uses a short opacity/clip transition followed by a single collapse rather than animated grid height.
-- Loose fan-made images are discovered only from the root of `public/assets/stickers/fan-made/`, laid out with ratio-driven CSS Grid masonry, and paginated 20 at a time. Their accordion state and page are stored in session storage. Grouped fan works keep source attribution; official sticker commerce actions use the labels configured in JSON.
+- Sticker groups come from `stickers.json`. Only official groups are displayed. They are independent, initially collapsed accordions whose DOM is created on first open. Grouped images use `data-src` plus an observer rooted to the sticker scroll surface. Closing a large group uses a short opacity/clip transition followed by a single collapse rather than animated grid height.
 - The gallery scans original images from `public/assets/gallery/`, uses generated WebP previews and a calculated two-column CSS Grid masonry, and opens originals in a full-viewport lightbox. Run `npm run gallery:optimize` after adding or changing originals, and commit the originals, previews, and manifest together.
 - The fan-fiction library reads `fan-fiction.json`, renders four physical books per shelf row on desktop and mobile, and scrolls vertically as rows grow. Each row has a complete wooden shelf board. The full-viewport reader provides chapter navigation, source/related-video links, a native mobile chapter select, and safe-area-aware controls.
 

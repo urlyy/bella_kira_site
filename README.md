@@ -11,7 +11,7 @@
 首页采用全屏章节式浏览，并以贝极星作为页面切换标记。目前包含：
 
 - 首页视频、贝拉介绍、应援指南、「一路繁花」粉丝轨迹与服装展示
-- 推荐视频、表情包、光影画廊与同人文书架
+- 表情包、光影画廊与同人文书架
 - 枝江相关主页和站外资源导航
 - 包含模型舞台、角色拼装、拼图与轻量小游戏的互动空间
 - 作为首页最后一章的站点公告、素材使用说明与反馈入口
@@ -100,7 +100,7 @@ npm run build
 ├── scripts/                    # 资源处理脚本
 ├── src/components/home/        # 首页各章节与页面导航
 ├── src/components/timeline/    # React + D3 粉丝时间线
-├── src/content/                # 推荐视频、表情包、同人文及互动入口数据
+├── src/content/                # 表情包、同人文及互动入口数据
 ├── src/features/               # 可复用的客户端功能
 ├── src/layouts/                # 全站页面布局
 ├── src/pages/                  # Astro 路由
@@ -113,24 +113,9 @@ npm run build
 
 ## 内容维护
 
-### 推荐视频
-
-编辑 `src/content/recommended-videos.json`。合集与视频会严格按照 JSON 数组顺序展示；封面应保存到：
-
-```text
-public/assets/recommended-videos/covers/
-```
-
-不要直接引用 Bilibili CDN 封面，以免因防盗链导致加载失败。
-
 ### 表情包
 
-配置位于 `src/content/stickers.json`：
-
-- 官方资源：`public/assets/stickers/official/`
-- 粉丝创作：`public/assets/stickers/fan-made/`
-
-受管理的粉丝创作合集应在 JSON 中保留作者、原始页面或授权信息。直接放在 `fan-made/` 根目录的散图会被构建时自动发现，不需要登记进 JSON；散图浏览器每页显示 20 张。公开资源目录名应尽量使用 URL 安全的 ASCII 名称。
+官方表情包在 `src/content/stickers.json` 的 `officialGroups` 中维护，素材位于 `public/assets/stickers/official/`。
 
 ### 画廊
 
